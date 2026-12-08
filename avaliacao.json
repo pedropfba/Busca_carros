@@ -1,0 +1,11 @@
+{
+  "_sobre": "Avaliação manual de cada finalista (análise de 08/12/2026). Chave = id do anúncio no Napista.",
+  "f48daff5-b35d-42cb-a2cc-f871ffe00df5": {"situacao": "recomendado", "nota": "Melhor encaixe no seu uso: trajetos curtos no elétrico, 462 cv. Abaixo da FIPE. Blindagem Rino com vidros AGP."},
+  "a51bb11a-a4cc-4f3e-979a-624ab504d084": {"situacao": "recomendado", "nota": "Mais novo da lista. Blindagem VRZ refeita em jan/2025 com 5 anos de garantia. Confirmar CNPJ da loja (Taubaté)."},
+  "e9d5b650-1c67-4d8c-b0c4-8f699382d5e0": {"situacao": "ok", "nota": "Maior aceleração do orçamento, abaixo da FIPE. Pior motor para trajetos de 6 km; manutenção de BMW M é cara."},
+  "36046ef0-d70c-42aa-86ac-272bc15d08a8": {"situacao": "ok", "nota": "Na FIPE e mais novo (2021). Pedir certificado e nome da blindadora."},
+  "7400bfe3-9ddb-48eb-b4f5-f4b7d217e520": {"situacao": "ok", "nota": "Pouco rodado e com laudo aprovado, mas 20% acima da FIPE e sem blindadora informada."},
+  "711f2c0e-810f-4604-9893-d6e0b813fa00": {"situacao": "evitar", "nota": "Motor modificado (Stage 2 e downpipe). Preço da descrição difere do anúncio."},
+  "dbb5ca1c-a736-4030-b74d-aa2f5c047a14": {"situacao": "evitar", "nota": "Motor modificado (Stage 2). Anúncio de X3 com descrição de X4 e cor diferente."},
+  "9ae37f22-b15b-48b1-9dd2-496430c930a4": {"situacao": "evitar", "nota": "Versão não bate com a FIPE informada (metade do preço). Confirmar o modelo pelo chassi."}
+}

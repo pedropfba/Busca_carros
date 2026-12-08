@@ -1,0 +1,269 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .bc { display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .bc h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .bc h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); }
+  .bc-lede { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); max-width: 72ch; }
+  .bc-lede b { color: var(--color-fg); font-variant-numeric: tabular-nums; }
+  .bc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
+  .bc-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .bc-tile .lbl { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .bc-tile .val { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
+  .bc-tile .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); overflow-wrap: anywhere; }
+  .bc-bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-sm); }
+  .bc-bar label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .bc-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: var(--cds-gap-md); }
+  .bc-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; border-top-width: 3px; }
+  .bc-card.recomendado { border-top-color: var(--color-ok); }
+  .bc-card.ok { border-top-color: var(--color-border-line); }
+  .bc-card.evitar { border-top-color: var(--color-bad); }
+  .bc-card .top { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); align-items: baseline; }
+  .bc-card .nome { font-weight: var(--cds-font-weight-medium); overflow-wrap: anywhere; }
+  .bc-card .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .bc-card .preco { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+  .bc-card dl { display: grid; grid-template-columns: auto 1fr; gap: 2px var(--cds-gap-md); margin: 0; font-size: var(--cds-font-size-caption); }
+  .bc-card dt { color: var(--color-fg-muted); }
+  .bc-card dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .bc-card .nota { font-size: var(--cds-font-size-body); margin: 0; }
+  .bc-card .alerta { font-size: var(--cds-font-size-caption); color: var(--color-bad); margin: 0; }
+  .bc-card a { color: inherit; font-size: var(--cds-font-size-caption); text-underline-offset: 3px; }
+  .bc-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid currentColor; white-space: nowrap; }
+  .bc-pill.recomendado { color: var(--color-ok); } .bc-pill.ok { color: var(--color-fg-muted); } .bc-pill.evitar { color: var(--color-bad); } .bc-pill.avaliar { color: var(--color-warn); }
+  .bc-good { color: var(--color-ok); } .bc-bad { color: var(--color-bad); }
+  .bc-chart { position: relative; min-height: 300px; }
+  .bc-chart svg { display: block; width: 100%; }
+  .bc-chart .tick text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+  .bc-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); max-width: 240px; }
+  .bc-legend { display: flex; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); flex-wrap: wrap; }
+  .bc-legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+  .bc-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .bc-foot summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .bc-foot li { color: var(--color-fg-muted); max-width: 75ch; }
+  .bc-err { color: var(--color-bad); }
+</style>
+
+<div class="bc">
+  <header id="topo">
+    <h1>Busca de Carro Blindado</h1>
+    <p class="bc-lede" data-draw="lede">—</p>
+  </header>
+
+  <section class="bc-tiles" id="resumo">
+    <div class="bc-tile">
+      <div class="lbl">Orçamento</div>
+      <div class="val" data-draw="t-orc">—</div>
+      <div class="sub">Zeekr 7X Premium + blindagem de SUV</div>
+    </div>
+    <div class="bc-tile">
+      <div class="lbl">Finalistas</div>
+      <div class="val dash-skeleton" data-draw="t-total" data-source="resumo" data-field="total" data-row="0">—</div>
+      <div class="sub">blindados em SP, 2020+, até 70 mil km</div>
+    </div>
+    <div class="bc-tile">
+      <div class="lbl">Recomendados</div>
+      <div class="val dash-skeleton" data-draw="t-rec" data-source="resumo" data-field="recomendados" data-row="0">—</div>
+      <div class="sub">depois da análise de vendedor e blindagem</div>
+    </div>
+    <div class="bc-tile">
+      <div class="lbl">Recomendado mais barato</div>
+      <div class="val dash-skeleton" data-draw="t-barato" data-source="resumo" data-field="preco_rec_min" data-row="0">—</div>
+      <div class="sub" data-draw="t-barato-nome" data-source="resumo" data-field="carro_rec_min" data-row="0">—</div>
+    </div>
+  </section>
+
+  <section id="carros">
+    <h2>Finalistas</h2>
+    <div class="bc-bar">
+      <label for="bc-sit">Mostrar</label>
+      <select id="bc-sit" class="dash-select" aria-label="Situação">
+        <option value="">Todos</option>
+        <option value="recomendado">Recomendados</option>
+        <option value="ok">Possíveis</option>
+        <option value="evitar">Evitar</option>
+      </select>
+      <label for="bc-marca">Marca</label>
+      <select id="bc-marca" class="dash-select" data-draw="marca" data-source="finalistas" aria-label="Marca"></select>
+    </div>
+    <div class="bc-cards" data-draw="cards" data-source="finalistas"></div>
+  </section>
+
+  <section id="grafico">
+    <h2>Preço × aceleração</h2>
+    <div class="bc-legend">
+      <span style="--c: var(--color-ok)">Recomendado</span>
+      <span style="--c: var(--cds-chart-muted)">Possível</span>
+      <span style="--c: var(--color-bad)">Evitar</span>
+      <span style="--c: transparent; outline: 1px dashed var(--cds-chart-reference)">linha tracejada = orçamento</span>
+    </div>
+    <div class="bc-chart" data-draw="chart" data-source="finalistas"></div>
+    <p class="bc-note">0–100 km/h aproximado, de fábrica e sem blindagem. A blindagem acrescenta uns 0,3 a 0,5 s. Quanto mais embaixo e à esquerda, mais rápido e mais barato.</p>
+  </section>
+
+  <details class="bc-foot" id="checklist">
+    <summary>Checklist antes de fechar negócio</summary>
+    <ul>
+      <li>Laudo cautelar aprovado: sem leilão, sem sinistro, chassi e motor conferindo.</li>
+      <li>Certificado de blindagem do Exército e averbação no documento (CRLV).</li>
+      <li>Blindadora, data da blindagem e garantia ainda válida e transferível; marca e data dos vidros (vida útil de ~5 a 10 anos).</li>
+      <li>Histórico de revisões na concessionária, com nota fiscal.</li>
+      <li>Híbrido ou elétrico: relatório de saúde da bateria na concessionária.</li>
+      <li>Nenhuma modificação de motor (remap, Stage, downpipe).</li>
+      <li>CNPJ do vendedor, Reclame Aqui e avaliações no Google.</li>
+      <li>Recall pendente: consulta pelo chassi no site da marca.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+  window.BC_ORCAMENTO = 490000;
+  window.bcBRL = (v) => v == null || v === '' ? '—' : Number(v).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  window.bcNum = (v, d = 0) => v == null || v === '' ? '—' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: d, minimumFractionDigits: d });
+  window.bcSafe = (u) => typeof u === 'string' && /^https?:\/\//.test(u) ? u : null;
+  window.bcEstado = { sit: '', marca: '' };
+  window.BC_ROT = { recomendado: 'Recomendado', ok: 'Possível', evitar: 'Evitar', 'a avaliar': 'A avaliar' };
+
+  dash.calc('resumo', {
+    title: 'Resumo dos finalistas',
+    description: 'Quantos finalistas e recomendados há, e o recomendado mais barato.',
+    inputs: ['finalistas'],
+    fn: (finalistas) => {
+      const rec = finalistas.filter((r) => r.situacao === 'recomendado').sort((a, b) => Number(a.preco) - Number(b.preco));
+      const precos = finalistas.map((r) => Number(r.preco));
+      return [{
+        total: finalistas.length,
+        recomendados: rec.length,
+        preco_rec_min: rec[0] ? Number(rec[0].preco) : null,
+        carro_rec_min: rec[0] ? `${rec[0].carro} ${rec[0].ano}` : 'nenhum',
+        preco_min: precos.length ? Math.min(...precos) : null,
+        preco_max: precos.length ? Math.max(...precos) : null,
+      }];
+    },
+  });
+
+  dash.draw('t-orc', (el) => { el.textContent = bcBRL(BC_ORCAMENTO); });
+
+  function bcTile(name, field, fmt) {
+    dash.draw(name, (el) => {
+      const r = dash.data('resumo');
+      if (r.status !== 'loading') el.classList.remove('dash-skeleton');
+      if (r.status !== 'ok' || !r.data || !r.data[0]) { el.textContent = r.status === 'error' ? 'Não carregou' : '—'; return; }
+      const v = r.data[0][field];
+      el.textContent = fmt ? fmt(v) : String(v);
+    });
+  }
+  bcTile('t-total', 'total');
+  bcTile('t-rec', 'recomendados');
+  bcTile('t-barato', 'preco_rec_min', bcBRL);
+  bcTile('t-barato-nome', 'carro_rec_min');
+
+  dash.draw('lede', (el) => {
+    const r = dash.data('resumo');
+    if (r.status !== 'ok' || !r.data || !r.data[0]) { el.textContent = r.status === 'error' ? 'Os dados não carregaram.' : '—'; return; }
+    const s = r.data[0];
+    const b = (t, f) => { const x = document.createElement('b'); x.textContent = t; x.dataset.source = 'resumo'; x.dataset.field = f; x.dataset.row = '0'; return x; };
+    el.replaceChildren(b(String(s.total), 'total'), ' carros blindados passam nos critérios, de ', b(bcBRL(s.preco_min), 'preco_min'), ' a ', b(bcBRL(s.preco_max), 'preco_max'), '. ', b(String(s.recomendados), 'recomendados'), ' são recomendados para o seu uso, que tem trajetos curtos todos os dias e favorece híbrido plug-in ou elétrico.');
+  });
+
+  document.querySelectorAll('#bc-sit').forEach((s) => s.addEventListener('change', () => { bcEstado.sit = s.value; dash.draw('cards'); }));
+
+  dash.draw('marca', (sel) => {
+    const g = dash.data('finalistas');
+    const marcas = g.status === 'ok' ? [...new Set(g.data.map((r) => r.marca))].sort() : [];
+    sel.replaceChildren(new Option('Todas', ''), ...marcas.map((m) => new Option(m, m)));
+    sel.value = bcEstado.marca;
+    sel.onchange = () => { bcEstado.marca = sel.value; dash.draw('cards'); };
+  });
+
+  dash.draw('cards', (box) => {
+    const g = dash.data('finalistas');
+    box.replaceChildren();
+    if (g.status !== 'ok') {
+      const p = document.createElement('p');
+      p.textContent = g.status === 'error' ? 'A lista de carros não carregou.' : 'Carregando carros…';
+      if (g.status === 'error') p.className = 'bc-err';
+      box.append(p); return;
+    }
+    const rows = g.data.filter((r) => (!bcEstado.sit || r.situacao === bcEstado.sit) && (!bcEstado.marca || r.marca === bcEstado.marca));
+    const mk = (tag, cls, text, field, id) => {
+      const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text;
+      if (field) { e.dataset.source = 'finalistas'; e.dataset.field = field; e.dataset.where = 'id=' + encodeURIComponent(id); }
+      return e;
+    };
+    for (const r of rows) {
+      const sit = r.situacao === 'a avaliar' ? 'avaliar' : r.situacao;
+      const c = mk('article', `bc-card ${sit}`); c.id = 'carro-' + r.id;
+      const top = mk('div', 'top');
+      const nm = mk('div'); nm.append(mk('div', 'nome', r.carro, 'carro', r.id));
+      const sub = mk('div', 'sub'); sub.append(mk('span', null, String(r.ano), 'ano', r.id), ' · ', mk('span', null, `${bcNum(r.km)} km`, 'km', r.id));
+      nm.append(sub);
+      top.append(nm, mk('span', `bc-pill ${sit}`, BC_ROT[r.situacao] || r.situacao, 'situacao', r.id));
+      c.append(top);
+      const pr = mk('div'); pr.append(mk('span', 'preco', bcBRL(r.preco), 'preco', r.id));
+      c.append(pr);
+      const dl = mk('dl');
+      const row = (k, v) => { dl.append(mk('dt', null, k)); const dd = mk('dd'); dd.append(v); dl.append(dd); };
+      const fipe = mk('span'); fipe.append(mk('span', null, bcBRL(r.fipe), 'fipe', r.id));
+      if (r.dif_fipe_pct != null && r.dif_fipe_pct !== '') {
+        const d = Number(r.dif_fipe_pct);
+        fipe.append(' (', mk('span', d <= 0 ? 'bc-good' : d > 15 ? 'bc-bad' : null, `${d > 0 ? '+' : ''}${bcNum(d, 1)}%`, 'dif_fipe_pct', r.id), ')');
+      }
+      row('FIPE', fipe);
+      row('0–100', mk('span', null, `${bcNum(r.zero_a_cem, 1)} s`, 'zero_a_cem', r.id));
+      row('Blindagem', mk('span', null, r.blindadora, 'blindadora', r.id));
+      const vend = mk('span'); vend.append(mk('span', null, r.vendedor, 'vendedor', r.id), ', ', mk('span', null, r.cidade, 'cidade', r.id));
+      row('Vendedor', vend);
+      c.append(dl);
+      if (r.nota) c.append(mk('p', 'nota', r.nota, 'nota', r.id));
+      if (r.alertas) c.append(mk('p', 'alerta', '⚠ ' + r.alertas));
+      const url = bcSafe(r.link);
+      if (url) { const a = mk('a', null, 'Ver anúncio no Napista ↗'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); }
+      box.append(c);
+    }
+    if (!rows.length) box.append(mk('p', 'bc-note', 'Nenhum carro com esse filtro.'));
+  });
+
+  dash.draw('chart', {
+    mount: (el) => {
+      const svg = d3.select(el).append('svg').attr('role', 'img');
+      const tip = d3.select(el).append('div').attr('class', 'bc-tip').style('opacity', 0);
+      return { svg, tip };
+    },
+    update: (el, { svg, tip }) => {
+      const g = dash.data('finalistas');
+      svg.selectAll('*').remove();
+      if (g.status !== 'ok') {
+        svg.attr('height', 40).append('text').attr('x', 0).attr('y', 24).style('fill', 'var(--cds-text-secondary)')
+          .text(g.status === 'error' ? 'O gráfico não carregou.' : 'Carregando…');
+        return;
+      }
+      const data = g.data.map((r) => ({ ...r, preco: Number(r.preco), zero_a_cem: Number(r.zero_a_cem) }));
+      const W = Math.max(280, el.clientWidth), H = 300, m = { t: 12, r: 16, b: 40, l: 44 };
+      svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+        .attr('aria-label', `Gráfico de ${data.length} carros: preço no eixo horizontal, 0 a 100 km/h no vertical.`);
+      const xmax = Math.max(BC_ORCAMENTO, d3.max(data, (d) => d.preco)) * 1.03;
+      const x = d3.scaleLinear().domain([Math.min(300000, d3.min(data, (d) => d.preco) * 0.95), xmax]).range([m.l, W - m.r]);
+      const y = d3.scaleLinear().domain([3.5, 5.5]).range([H - m.b, m.t]);
+      const nt = W < 480 ? 3 : 5;
+      svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${H - m.b})`)
+        .call(d3.axisBottom(x).ticks(nt).tickFormat((v) => `R$ ${v / 1000} mil`)).call((a) => a.select('.domain').style('stroke', 'var(--cds-chart-axis)'))
+        .call((a) => a.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
+      svg.append('g').attr('transform', `translate(${m.l},0)`)
+        .call(d3.axisLeft(y).ticks(4).tickFormat((v) => `${String(v).replace('.', ',')} s`))
+        .call((a) => a.select('.domain').remove())
+        .call((a) => a.selectAll('line').attr('x2', W - m.l - m.r).style('stroke', 'var(--cds-chart-grid)'));
+      svg.append('line').attr('x1', x(BC_ORCAMENTO)).attr('x2', x(BC_ORCAMENTO)).attr('y1', m.t).attr('y2', H - m.b)
+        .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+      const cor = (s) => s === 'recomendado' ? 'var(--color-ok)' : s === 'evitar' ? 'var(--color-bad)' : 'var(--cds-chart-muted)';
+      svg.append('g').selectAll('circle').data(data).join('circle')
+        .attr('cx', (d) => x(d.preco)).attr('cy', (d) => y(d.zero_a_cem)).attr('r', 7)
+        .style('fill', (d) => cor(d.situacao)).style('stroke', 'var(--color-bg)').style('stroke-width', 1.5)
+        .on('pointerenter pointermove', (ev, d) => {
+          const [px, py] = d3.pointer(ev, el);
+          tip.style('opacity', 1).style('left', `${Math.min(px + 12, el.clientWidth - 250)}px`).style('top', `${py + 12}px`)
+            .text(`${d.carro} ${d.ano} · ${bcBRL(d.preco)} · ${bcNum(d.zero_a_cem, 1)} s · ${BC_ROT[d.situacao] || d.situacao}`);
+        })
+        .on('pointerleave', () => tip.style('opacity', 0));
+    },
+  });
+</script>

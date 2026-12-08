@@ -2,7 +2,7 @@
 
 Busca de carro **blindado** para o Pedro em São Paulo: anúncios, procedência do vendedor, km, FIPE e blindagem, e comparação com alternativas (carro zero blindado, serviço de carro blindado com chofer).
 
-> Situação em 08/12/2026: primeira rodada feita. **Comece pela [análise de 08/12](relatorios/2026-12-08-analise.md).**
+> Situação em 08/12/2026: primeira rodada feita. **Comece pela [análise de 08/12](relatorios/2026-12-08-analise.md)** ou pelo painel no Claude: https://claude.ai/artifact/T2uBTybhoSYhyee6BR2Nex
 
 ## Critérios atuais ([`criterios.json`](criterios.json))
 - Orçamento até **R$ 490 mil** (= Zeekr 7X Premium R$ 378 mil + blindagem de SUV ~R$ 110 mil)
@@ -21,6 +21,8 @@ python3 busca.py
   - `dados/AAAA-MM-DD/anuncios.json` e `finalistas.json`
   - `relatorios/AAAA-MM-DD-auto.md`: tabela com FIPE e alertas automáticos (motor modificado, blindadora não informada, versão inconsistente com a FIPE, menção a leilão ou sinistro)
 - Rede necessária: `napista.com.br`.
+
+Para atualizar o painel no Claude: `python3 painel.py` gera `painel/finalistas.json` (junta a busca com a avaliação manual de `avaliacao.json`), que é enviado ao painel como novo anexo. A página do painel fica em `painel/index.html`.
 
 ## Limites conhecidos
 - Webmotors, OLX e CarroSP bloqueiam acesso automático (verificação anti-robô). Esses links são abertos manualmente.
