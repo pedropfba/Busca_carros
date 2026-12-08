@@ -1,0 +1,416 @@
+[
+ {
+  "id": "e9d5b650-1c67-4d8c-b0c4-8f699382d5e0",
+  "versionName": "Bmw X4 M Competition 3.0 Bi-tb 510cv Aut.",
+  "modelYear": 2020,
+  "manufacturedYear": 2019,
+  "mileage": 55000,
+  "isNotFinanciable": false,
+  "seller": "Elicar Veiculos Ltda",
+  "price": 380000,
+  "location": {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "neighborhood": "Mooca",
+   "street": "Avenida Paes de Barros",
+   "number": "1621",
+   "complement": "",
+   "geoLocation": {
+    "latitude": -23.566556,
+    "longitude": -46.59194470000001
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-12-03T18:17:47.745Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "7cf27388-7a1c-46b3-a741-f3919e9006fe",
+  "makeName": "Bmw",
+  "modelName": "X4",
+  "compMakeModelName": "Bmw X4",
+  "compVersionName": "M Competition 3.0 Bi-tb 510cv Aut.",
+  "sellerCommercialPartnerCode": 21096,
+  "newVehicle": false,
+  "activeProductTags": [],
+  "campaignGroupId": "bmw-x4-de-6-a-8-anos-em-sao-paulo-sp",
+  "_busca": "sp/bmw/x4/blindado",
+  "zero_a_cem": 4.1,
+  "detalhes": {
+   "fipe": 401505,
+   "description": "* BLINDADO CARBON NIVEL III-A.*\nACEITAMOS TROCA/FINANCIAMENTO. VEICULOS REVISADOS E COM GARANTIA, CHAVE RESERVA E MANUAL. ESTAMOS COMPRANDO. TRABALHAMOS COM CONSIGNAÇÃO(VENDER SEU VEICULO). RESERVAMO-NOS O DIREITO DE CORRIGIR POSSÍVEIS ERROS DE DIGITAÇÃO.",
+   "cor": "Cinza",
+   "selos": [
+    "🔒 Com garantia",
+    "🤑 Abaixo da Fipe",
+    "🛠️ Revisado",
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [],
+  "link": "https://napista.com.br/anuncios/e9d5b650-1c67-4d8c-b0c4-8f699382d5e0"
+ },
+ {
+  "id": "a51bb11a-a4cc-4f3e-979a-624ab504d084",
+  "versionName": "Porsche Macan S 2.9/3.0 Bi-turbo",
+  "modelYear": 2022,
+  "manufacturedYear": 2022,
+  "mileage": 46130,
+  "isNotFinanciable": false,
+  "seller": "Monaco Automoveis",
+  "price": 429900,
+  "location": {
+   "city": "Taubaté",
+   "state": "São Paulo",
+   "neighborhood": "Parque Senhor do Bonfim",
+   "street": "Avenida Charles Schnneider",
+   "number": "1619",
+   "complement": "",
+   "geoLocation": {
+    "latitude": -23.0258881,
+    "longitude": -45.5819487
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-07-24T20:07:50.575Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "ad17ab29-1199-4747-9de6-70a219b36554",
+  "makeName": "Porsche",
+  "modelName": "MACAN",
+  "compMakeModelName": "Porsche Macan",
+  "compVersionName": "S 2.9/3.0 Bi-turbo",
+  "sellerCommercialPartnerCode": 314175,
+  "newVehicle": false,
+  "activeProductTags": [
+   "FEIRAO_NOV_2026"
+  ],
+  "campaignGroupId": "porsche-macan-de-3-a-5-anos-em-taubate-sp",
+  "_busca": "sp/porsche/macan/blindado",
+  "zero_a_cem": 4.8,
+  "detalhes": {
+   "fipe": 409240,
+   "description": "BLINDADA RECENTEMENTE (JAN. 25), BLINDAGEM NA GARANTIA POR 5 ANOS / Blindadora VRZ com Vidros AGP Nível IIIA / PPF Frontal   Maçaneta   Quinas de Porta / Pacote SportChrono / Banco vias / Interno Vermelho Bordeaux / Teto translúcido panorâmico / Sistema de Som Bose / Rodas Spyder RS 21'",
+   "cor": "Preto",
+   "selos": []
+  },
+  "alertas": [],
+  "link": "https://napista.com.br/anuncios/a51bb11a-a4cc-4f3e-979a-624ab504d084"
+ },
+ {
+  "id": "f48daff5-b35d-42cb-a2cc-f871ffe00df5",
+  "versionName": "Porsche Cayenne 3.0 E Hybrid Tiptronic S 4wd",
+  "modelYear": 2020,
+  "manufacturedYear": 2019,
+  "mileage": 52000,
+  "isNotFinanciable": false,
+  "seller": "Elicar Veiculos Ltda",
+  "price": 358000,
+  "location": {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "neighborhood": "Mooca",
+   "street": "Avenida Paes de Barros",
+   "number": "1621",
+   "complement": "",
+   "geoLocation": {
+    "latitude": -23.566556,
+    "longitude": -46.59194470000001
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-11-25T12:21:18.281Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "7cf27388-7a1c-46b3-a741-f3919e9006fe",
+  "makeName": "Porsche",
+  "modelName": "CAYENNE",
+  "compMakeModelName": "Porsche Cayenne",
+  "compVersionName": "3.0 E Hybrid Tiptronic S 4wd",
+  "sellerCommercialPartnerCode": 21096,
+  "newVehicle": false,
+  "activeProductTags": [],
+  "campaignGroupId": "porsche-cayenne-de-6-a-8-anos-em-sao-paulo-sp",
+  "_busca": "sp/porsche/cayenne/blindado",
+  "zero_a_cem": 5.0,
+  "detalhes": {
+   "fipe": 369620,
+   "description": "* BLINDADO RINO NIVEL III-A VIDROS AGP B33 *\nACEITAMOS TROCA/FINANCIAMENTO. VEICULOS REVISADOS E COM GARANTIA, CHAVE RESERVA E MANUAL. ESTAMOS COMPRANDO. TRABALHAMOS COM CONSIGNAÇÃO(VENDER SEU VEICULO). RESERVAMO-NOS O DIREITO DE CORRIGIR POSSÍVEIS ERROS DE DIGITAÇÃO.",
+   "cor": "Azul",
+   "selos": [
+    "🔒 Com garantia",
+    "🛠️ Revisado",
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [],
+  "link": "https://napista.com.br/anuncios/f48daff5-b35d-42cb-a2cc-f871ffe00df5"
+ },
+ {
+  "id": "711f2c0e-810f-4604-9893-d6e0b813fa00",
+  "versionName": "Bmw X4 M Competition 3.0 Bi-tb 510cv Aut.",
+  "modelYear": 2020,
+  "manufacturedYear": 2019,
+  "mileage": 24000,
+  "isNotFinanciable": false,
+  "seller": "Tcar Imports",
+  "price": 409900,
+  "location": {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "neighborhood": "Vila Gomes Cardim",
+   "street": "Rua Serra de Bragança",
+   "number": "1212",
+   "complement": "Loja",
+   "geoLocation": {
+    "latitude": -23.5442242,
+    "longitude": -46.5634934
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-11-04T20:00:30.428Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "9371c402-e750-4931-9823-20adbd60cd87",
+  "makeName": "Bmw",
+  "modelName": "X4",
+  "compMakeModelName": "Bmw X4",
+  "compVersionName": "M Competition 3.0 Bi-tb 510cv Aut.",
+  "sellerCommercialPartnerCode": 117646,
+  "newVehicle": false,
+  "activeProductTags": [],
+  "campaignGroupId": "bmw-x4-de-6-a-8-anos-em-sao-paulo-sp",
+  "_busca": "sp/bmw/x4/blindado",
+  "zero_a_cem": 4.1,
+  "detalhes": {
+   "fipe": 401505,
+   "description": " Informações do Veículo:\n\n Preço: R$ 424.900,00\n Modelo: BMW X4 M Competition\n Ano: 2020\n Cor: Toronto Red\n Interior: Preto\n Quilometragem: 24.000 km\n\n Destaques do veículo:\n\n* Blindagem Autostar\n* Preparação Stage 2\n* Downpipe\n* Motorização 3.0 TwinPower Turbo\n* Motor 6 cilindros em linha\n* Câmbio automático M Steptronic\n* Tração integral xDrive\n* Performance e esportividade da divisão BMW M\n\n TCAR IMPORTS – A loja mais famosa do \n\n GARANTIA DE 1 ANO TERCEIRIZADA\nConsulte ",
+   "cor": "Vermelho",
+   "selos": [
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [
+   "motor modificado (remap/downpipe): perde garantia, mais desgaste"
+  ],
+  "link": "https://napista.com.br/anuncios/711f2c0e-810f-4604-9893-d6e0b813fa00"
+ },
+ {
+  "id": "36046ef0-d70c-42aa-86ac-272bc15d08a8",
+  "versionName": "Bmw X3 3.0 M Competition Auto",
+  "modelYear": 2021,
+  "manufacturedYear": 2020,
+  "mileage": 49000,
+  "isNotFinanciable": false,
+  "seller": "São Caetano Automóveis",
+  "price": 429000,
+  "location": {
+   "city": "São Caetano do Sul",
+   "state": "São Paulo",
+   "neighborhood": "Santo Antônio",
+   "street": "Avenida Goiás",
+   "number": "981",
+   "complement": "",
+   "geoLocation": {
+    "latitude": -23.6161789,
+    "longitude": -46.5670017
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-09-24T07:37:38.291Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "dd26020a-ae32-4aad-bf38-3dbd5ebcaec9",
+  "makeName": "Bmw",
+  "modelName": "X3",
+  "compMakeModelName": "Bmw X3",
+  "compVersionName": "3.0 M Competition Auto",
+  "sellerCommercialPartnerCode": 291,
+  "newVehicle": false,
+  "activeProductTags": [],
+  "campaignGroupId": "bmw-x3-de-6-a-8-anos-em-sao-caetano-do-sul-sp",
+  "_busca": "sp/bmw/x3/blindado",
+  "zero_a_cem": 4.1,
+  "detalhes": {
+   "fipe": 431807,
+   "description": "Blindado NIIIA Blindarte Vidros AGP B33\nSÃO CAETANO AUTOMÓVEIS, a loja mais antiga em atividade do Brasil, 65 anos.\nTodos os nossos veículos possuem laudo cautelar e pesquisa para sua segurança.\nConsulte nossas opções de financiamento com e sem entrada com crédito rápido e fácil. Somos correspondente bancário das principais financeiras do mercado.\nAceitamos carta de crédito e fazemos troca com troco.\nTemos autorização do Exército para comercialização de veículos blindados.\nA São Caetano Automóveis se reserva o direito de corrigir eventuais erros de digitação.\nCrédito sujeito a aprovação.",
+   "cor": "Preto",
+   "selos": [
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [
+   "blindadora não informada"
+  ],
+  "link": "https://napista.com.br/anuncios/36046ef0-d70c-42aa-86ac-272bc15d08a8"
+ },
+ {
+  "id": "7400bfe3-9ddb-48eb-b4f5-f4b7d217e520",
+  "versionName": "Bmw X4 M40i 3.0 Turbo 388cv Aut.",
+  "modelYear": 2020,
+  "manufacturedYear": 2020,
+  "mileage": 20000,
+  "isNotFinanciable": false,
+  "seller": "Mj Cars",
+  "price": 348800,
+  "location": {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "neighborhood": "Mooca",
+   "street": "Rua Tamarataca",
+   "number": "82",
+   "complement": "",
+   "geoLocation": {
+    "latitude": -23.5636985,
+    "longitude": -46.5915958
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-12-05T12:23:04.608Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "7315b96f-2deb-4adb-aa78-29d90daf297b",
+  "makeName": "Bmw",
+  "modelName": "X4",
+  "compMakeModelName": "Bmw X4",
+  "compVersionName": "M40i 3.0 Turbo 388cv Aut.",
+  "sellerCommercialPartnerCode": 454245,
+  "newVehicle": false,
+  "activeProductTags": [
+   "FEIRAO_NOV_2026"
+  ],
+  "campaignGroupId": "bmw-x4-de-6-a-8-anos-em-sao-paulo-sp",
+  "_busca": "sp/bmw/x4/blindado",
+  "zero_a_cem": 4.9,
+  "detalhes": {
+   "fipe": 291058,
+   "description": "Nós da Mjcars trabalhamos com um novo conceito em atendimento de veículos.\n\nFinanciamentos em até 60x, laudo cautelar aprovado, veículos polidos e higienizados. Aceitamos seu carro como parte de pagamento, compra com troco, carta de crédito e consignações.\n\nReservamo-nos o direito de corrigir possíveis erros de digitação.",
+   "cor": "Preto",
+   "selos": [
+    "🥳 Laudo aprovado",
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [
+   "blindadora não informada"
+  ],
+  "link": "https://napista.com.br/anuncios/7400bfe3-9ddb-48eb-b4f5-f4b7d217e520"
+ },
+ {
+  "id": "9ae37f22-b15b-48b1-9dd2-496430c930a4",
+  "versionName": "Porsche Cayenne S 3.0 V6 416cv (híbrido)",
+  "modelYear": 2020,
+  "manufacturedYear": 2019,
+  "mileage": 56000,
+  "isNotFinanciable": false,
+  "seller": "Pg Motors",
+  "price": 399900,
+  "location": {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "neighborhood": "Vila Leopoldina",
+   "street": "Rua Guaipá",
+   "number": "657",
+   "complement": "",
+   "geoLocation": {
+    "latitude": -23.521577,
+    "longitude": -46.7286963
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-11-13T21:14:18.429Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "008b59e5-1162-446d-ad89-c6a02d166832",
+  "makeName": "Porsche",
+  "modelName": "CAYENNE",
+  "compMakeModelName": "Porsche Cayenne",
+  "compVersionName": "S 3.0 V6 416cv (híbrido)",
+  "sellerCommercialPartnerCode": 450176,
+  "newVehicle": false,
+  "activeProductTags": [
+   "FEIRAO_NOV_2026"
+  ],
+  "campaignGroupId": "porsche-cayenne-de-6-a-8-anos-em-sao-paulo-sp",
+  "_busca": "sp/porsche/cayenne/blindado",
+  "zero_a_cem": 5.0,
+  "detalhes": {
+   "fipe": 198829,
+   "description": "BLINDAGEM NÍVEL IIIA / BLINDADORA TECNO COM VIDROS PG SUPER SLIM / TETO PANORAMICO TRANSLÚCIDO. Bancos de couro, ar-condicionado digital, central multimídia, faróis de xenônio, piloto automático e câmera de ré. Veículos revisados, laudos aprovados e procedência garantida. Financiamento rápido, aceitamos usado e parcelamos no cartão em até 18x (consulte condições). PG Motors: transparência e qualidade.",
+   "cor": "Preto",
+   "selos": [
+    "🛠️ Revisado",
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [
+   "preço muito acima da FIPE informada: versão pode estar errada"
+  ],
+  "link": "https://napista.com.br/anuncios/9ae37f22-b15b-48b1-9dd2-496430c930a4"
+ },
+ {
+  "id": "dbb5ca1c-a736-4030-b74d-aa2f5c047a14",
+  "versionName": "Bmw X3 M Competition 3.0 Bi-tb 510cv Aut.",
+  "modelYear": 2020,
+  "manufacturedYear": 2019,
+  "mileage": 49200,
+  "isNotFinanciable": false,
+  "seller": "Tcar Imports",
+  "price": 449900,
+  "location": {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "neighborhood": "Vila Gomes Cardim",
+   "street": "Rua Serra de Bragança",
+   "number": "1212",
+   "complement": "Loja",
+   "geoLocation": {
+    "latitude": -23.5442242,
+    "longitude": -46.5634934
+   },
+   "uf": "SP"
+  },
+  "createdDate": "2026-09-16T14:46:47.413Z",
+  "equipments": [],
+  "vehicleImplements": [],
+  "badges": [],
+  "features": [],
+  "sellerId": "9371c402-e750-4931-9823-20adbd60cd87",
+  "makeName": "Bmw",
+  "modelName": "X3",
+  "compMakeModelName": "Bmw X3",
+  "compVersionName": "M Competition 3.0 Bi-tb 510cv Aut.",
+  "sellerCommercialPartnerCode": 117646,
+  "newVehicle": false,
+  "activeProductTags": [],
+  "campaignGroupId": "bmw-x3-de-6-a-8-anos-em-sao-paulo-sp",
+  "_busca": "sp/bmw/x3/blindado",
+  "zero_a_cem": 4.1,
+  "detalhes": {
+   "fipe": 394063,
+   "description": " Informações do Veículo:\n\nPreço: R$449.900,00\nBMW X4 3.0 TWINPOWER GASOLINA M COMPETITION STEPTRONIC \nAno: 2020\nCor: Preta \nQuilometragem: 49.200km\n\nDestaques:\n\n* Stage 2 Motor e Câmbio\n•\tTeto Solar panorâmico \n* Blindada Leandrini\n* Vidros AGP b33\n* 510 cv de potência \n\n GARANTIA DE 1 ANO TERCEIRIZADA \n\n TCAR IMPORTS - A loja mais famosa do Brasil ",
+   "cor": "Cinza",
+   "selos": [
+    "😱 Baixa Km"
+   ]
+  },
+  "alertas": [
+   "motor modificado (remap/downpipe): perde garantia, mais desgaste",
+   "anúncio de X3 mas a descrição cita X4"
+  ],
+  "link": "https://napista.com.br/anuncios/dbb5ca1c-a736-4030-b74d-aa2f5c047a14"
+ }
+]

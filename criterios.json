@@ -1,0 +1,41 @@
+{
+  "orcamento_max": 490000,
+  "ano_min": 2020,
+  "km_max": 70000,
+  "zero_a_cem_max": 5.6,
+  "uf": "sp",
+  "observacao": "Orçamento = Zeekr 7X Premium (R$ 378 mil) + blindagem de SUV (~R$ 110 mil). Com o Zeekr 7X Flagship de referência, o teto sobe para ~R$ 570 mil.",
+  "buscas_napista": [
+    "sp/bmw/x3/blindado",
+    "sp/bmw/x4/blindado",
+    "sp/bmw/serie-3/blindado",
+    "sp/bmw/x5/blindado",
+    "sp/bmw/i4/blindado",
+    "sp/bmw/ix/blindado",
+    "sp/porsche/macan/blindado",
+    "sp/porsche/cayenne/blindado",
+    "sp/porsche/taycan/blindado",
+    "sp/mercedes-benz/gle/blindado",
+    "sp/mercedes-benz/classe-c/blindado"
+  ],
+  "zero_a_cem_aprox": [
+    ["x[34].*m competition|x[34] m\\b", 4.1],
+    ["m40i", 4.9],
+    ["m340i", 4.4],
+    ["x5.*50e", 4.8],
+    ["x5.*45e", 5.6],
+    ["x5.*m60i|m50i", 4.3],
+    ["ix.*(50|m60)", 4.6],
+    ["i4.*m50", 3.9],
+    ["macan.*gts", 4.5],
+    ["macan s\\b|macan s ", 4.8],
+    ["macan turbo", 4.3],
+    ["cayenne.*e-? ?hybrid", 5.0],
+    ["cayenne.*gts", 4.5],
+    ["cayenne s\\b|cayenne s ", 5.0],
+    ["cayenne turbo", 3.9],
+    ["taycan", 4.0],
+    ["gle 53|amg 53", 5.3],
+    ["c ?43", 4.7]
+  ]
+}
