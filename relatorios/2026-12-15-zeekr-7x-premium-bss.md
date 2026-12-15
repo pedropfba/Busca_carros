@@ -127,3 +127,18 @@ Fonte: https://zeekr.cical.com.br/wp-content/uploads/2026/08/Ficha-Tecnica-7x.pd
   5. Ajustar o seguro.
   - São **uns 2 a 3 meses sem o carro.**
 - Referência de preço: 2 anúncios de Flagship 2026 com 11–13 mil km por ~R$ 410 mil. Com a blindagem (R$ 80–125 mil), o total fica em **R$ 490–535 mil**.
+
+## 11. Atualização em 15/12: nova geração, reputação das blindadoras e Flagships usados
+- **Novo 7X no Brasil até abril de 2027** (Quatro Rodas, 11/12/2026): 900 V, até 795 cv, suspensão adaptativa (CDC) de série, lidar e 31 sensores, vidros laminados nas portas. Versões e preços para o Brasil ainda não divulgados.
+- **FIPE do Flagship 2027 já em queda:** R$ 430.594 (ago) → R$ 425.089 (out) → R$ 421.263 (nov). Flagship 2026: **R$ 405.120**.
+- **Flagships usados à venda (Napista, 15/12):**
+  - VCR Motors (Bragança Paulista/SP): 2026, 13 mil km, cinza, IPVA pago, **R$ 409.900**.
+  - 520 Motors (Ponta Grossa/PR): 2026, 11 mil km, branco, único dono, **R$ 409.520**.
+  - Webmotors, OLX e Mobiauto não puderam ser lidos daqui (bloqueio anti-robô).
+- **Reclame Aqui:**
+
+| Blindadora | Situação |
+|---|---|
+| BSS | "Sem reputação" (poucas reclamações): 4 entre jun e nov/2026, **só 25% respondidas**, tempo médio de ~3 dias. Casos: delaminação recusada em 2026, entrada de água, atrasos |
+| Tetra | "Sem reputação": nenhuma reclamação entre set/2025 e fev/2026. Caso conhecido: delaminação em 3 anos, garantia negada por falta de revisões |
+| Carbon | **"Ótimo", nota 8,5** (jan–jun/2026), resposta em ~3 h. Indicada no Guia Reclame Aqui 2026. Casos: atrasos e um cliente insatisfeito com a qualidade |
