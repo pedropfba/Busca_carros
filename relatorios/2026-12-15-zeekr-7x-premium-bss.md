@@ -29,11 +29,11 @@ O Reclame Aqui tem queixas contra a BSS (vedação, entrada de água, sensores),
 | Referência | Valor |
 |---|---|
 | Pedido | R$ 484 mil |
-| Equivalente novo (Premium R$ 378 mil + BSS R$ 125 mil) | R$ 503 mil (o pedido é só ~4% abaixo) |
+| Equivalente novo (Premium **R$ 398 mil**, preço atual praticado + BSS R$ 125 mil) | R$ 523 mil (o pedido fica ~7,5% abaixo) |
 | Usados à venda (Napista, 15/12): **Flagship 2026 sem blindagem, 11–13 mil km** | **~R$ 410 mil** (vs R$ 448–478 mil novo: ~10–14% de desconto em menos de 1 ano) |
-| Estimativa justa: carro com 60 km (−5 a −8% sobre R$ 378–390 mil) + blindagem usada (~65–75% de R$ 125 mil) | **~R$ 440–460 mil** |
+| Estimativa justa: carro com 60 km (−5 a −8% sobre R$ 398 mil) + blindagem usada (~65–75% de R$ 125 mil) | **~R$ 450–470 mil** |
 
-Contraproposta sugerida: começar em **~R$ 445 mil**, com alvo de no máximo **R$ 460 mil**. A favor dessa compra pesa a disponibilidade imediata, sem os ~35 dias úteis de blindagem mais a autorização do Exército.
+Contraproposta sugerida (revisada com o preço de R$ 398 mil): começar em **~R$ 455 mil**, com alvo de no máximo **R$ 465 mil**. A favor dessa compra pesa a disponibilidade imediata, sem os ~35 dias úteis de blindagem mais a autorização do Exército.
 
 ## 3. Premium × Flagship
 
@@ -84,3 +84,46 @@ Para ficar perto de **5 s blindado**, o carro precisa fazer ~4,5 s de fábrica:
   - Macan S: ~5,2 s;
   - X3 ou X4 M Competition: ~4,5 s.
 - Audi A5 (272 cv) e Q5 de entrada: em torno de 5,5–6 s de fábrica, perto de 6 s ou mais blindados. Não chegam aos 5 s.
+
+## 8. Premium × Flagship: lista completa (ficha técnica oficial, concessionária Zeekr)
+
+Fonte: https://zeekr.cical.com.br/wp-content/uploads/2026/08/Ficha-Tecnica-7x.pdf
+
+**O que é diferente:**
+
+| Item | Premium | Flagship |
+|---|---|---|
+| Tração / motores | Traseira, 1 motor | Integral, 2 motores |
+| Potência | 310 kW / 421 cv | 475 kW / 646 cv |
+| Torque | 440 Nm | 710 Nm |
+| 0–100 km/h | 6,0 s | 3,8 s |
+| Autonomia (PBEV/Inmetro) | 491 km | 423 km |
+| Suspensão dianteira e traseira | Convencional, molas helicoidais | **Pneumática com amortecimento contínuo (CCD)** |
+| Altura do solo | 173 mm | 172 / 230 mm (ajustável) |
+| Freio dianteiro | Disco ventilado, 2 pistões | **Akebono**, disco perfurado e ventilado |
+| Peso vazio | 2.340 kg | 2.460 kg |
+| Rodas | Alumínio 19" (20" opcional) | **Alumínio forjado 21"** |
+| Pneus | 255/50 R19 (ou 265/45 R20) | 265/40 R21 |
+| Porta-malas dianteiro (frunk) | 62 L | 44 L |
+| **Portas elétricas automáticas** | Não | **Sim** |
+| Bancos | "Premium soft" PU preto | **Couro Nappa** preto (opcional roxo e branco) |
+| Painel | Preto ou cinza | Preto ou cinza, opcional claro |
+| Cor exclusiva | — | Roxo Interstellar |
+
+**O que é igual:** bateria de 100 kWh e 800 V, velocidade máxima de 200 km/h, dimensões, porta-malas traseiro (616 / 1.978 L), 7 airbags, **ADAS completo com 12 câmeras** (piloto adaptativo, mantenedor de faixa, manobra evasiva, ponto cego, tráfego cruzado, mitigação de colisão dianteira e traseira, monitor de fadiga), câmera 360°, HUD, tela de 16" e painel de 13", processador Qualcomm 8295, **som ZEEKR de 21 alto-falantes**, bancos dianteiros elétricos com memória, aquecimento, ventilação e massagem, teto panorâmico com cortina elétrica, farol alto automático, sensor de chuva e retrovisor eletrocrômico.
+
+## 9. Portas elétricas do Flagship + blindagem
+- Detecção de obstáculo: a porta detecta alguém ou algo à frente e abre só um pouco. As avaliações dizem que pode ser **sensível demais ou hesitar**, e que nem sempre vê objetos na altura da janela.
+- Dá para **desativar a abertura e o fechamento elétricos e ajustar a velocidade**, num submenu da central chamado "Proteção Infantil" (avaliação portuguesa; confirmar no carro brasileiro).
+- **Risco com blindagem:** a porta blindada fica bem mais pesada (vidro balístico mais manta). Motor e dobradiças foram dimensionados para a porta original. Além disso, o contrato da BSS **não cobre a perda de funções de série** (8.5-VIII). Antes de blindar um Flagship, pedir por escrito à blindadora quantos 7X Flagship ela já blindou, se precisa reforçar dobradiças ou trocar o atuador, e quem garante as portas elétricas. Pedir também à Zeekr que confirme se mantém a garantia das portas.
+
+## 10. Flagship usado + blindagem
+- Blindadoras aceitam carro usado. Condições: bom estado, vistoria prévia (sem reparos estruturais ou batidas mal reparadas, portas alinhadas) e **projeto/molde de vidros para o 7X** disponível. Perguntar quantos 7X a blindadora já fez e o prazo do kit.
+- **Ordem do processo:**
+  1. Comprar o carro e transferi-lo para o seu nome.
+  2. Pedir a autorização do Exército no seu nome, com antecedentes e declaração de idoneidade assinada no gov.br.
+  3. Blindar (BSS: até 35 dias úteis depois da autorização).
+  4. Obter a Declaração de Blindagem e anotar no Detran.
+  5. Ajustar o seguro.
+  - São **uns 2 a 3 meses sem o carro.**
+- Referência de preço: 2 anúncios de Flagship 2026 com 11–13 mil km por ~R$ 410 mil. Com a blindagem (R$ 80–125 mil), o total fica em **R$ 490–535 mil**.
